@@ -138,4 +138,4 @@ Return to UI → Update JTable
 **"MySQL JDBC Driver not found"** → Add the connector JAR to classpath  
 **"Access denied for user"** → Check username/password in `DBConnection.java`  
 **"Table doesn't exist"** → Run `database_setup.sql` in MySQL first  
-**Blank table in UI** → Confirm `bookhub_db` has data (check with `SELECT * FROM books;`)
+**"Blank table in UI"** → Confirm `bookhub_db` has data (check with `SELECT * FROM books;`)
