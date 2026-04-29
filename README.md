@@ -1,4 +1,4 @@
-# BookHub# 📚 BookHub — Desktop Book Management System
+# 📚 BookHub — Desktop Book Management System
 
 **Core Java · OOP · JDBC · MySQL · Java Swing**
 
